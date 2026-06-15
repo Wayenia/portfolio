@@ -1,0 +1,1477 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Souleymane Sebgo | D&eacute;veloppeur Full-Stack &amp; Coach IA
+    </title>
+    <meta
+      name="description"
+      content="Portfolio de Souleymane Sebgo - D&eacute;veloppeur Full-Stack, Mobile (Flutter/Dart), Back-end (Django REST), Int&eacute;grateur IA g&eacute;n&eacute;rative pour les carri&egrave;res tech."
+    />
+    <meta
+      name="keywords"
+      content="d&eacute;veloppeur full-stack, flutter, django, API REST, IA g&eacute;n&eacute;rative, portfolio, Burkina Faso, Ouagadougou"
+    />
+    <meta name="author" content="Souleymane Sebgo" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- ===== PRELOADER ===== -->
+    <div id="preloader">
+      <div class="loader-content">
+        <div class="loader-ring"></div>
+        <span class="loader-text">SS</span>
+      </div>
+    </div>
+
+    <!-- ===== CURSOR ===== -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- ===== NAVIGATION ===== -->
+    <header id="header">
+      <nav class="navbar container">
+        <a href="#accueil" class="logo" aria-label="Accueil">
+          <span class="logo-bracket">&lt;</span>SEBGO Souleymane<span
+            class="logo-bracket"
+            >/&gt;</span
+          >
+        </a>
+        <ul class="nav-links" id="navLinks">
+          <li>
+            <a href="#accueil" class="nav-link active" data-section="accueil"
+              >Accueil</a
+            >
+          </li>
+          <li>
+            <a href="#apropos" class="nav-link" data-section="apropos"
+              >&Agrave; propos</a
+            >
+          </li>
+          <li>
+            <a href="#competences" class="nav-link" data-section="competences"
+              >Comp&eacute;tences</a
+            >
+          </li>
+          <li>
+            <a href="#projets" class="nav-link" data-section="projets"
+              >Projets</a
+            >
+          </li>
+          <li>
+            <a
+              href="#certifications"
+              class="nav-link"
+              data-section="certifications"
+              >Certifications</a
+            >
+          </li>
+          <li>
+            <a href="#contact" class="nav-link" data-section="contact"
+              >Contact</a
+            >
+          </li>
+        </ul>
+        <div class="nav-actions">
+          <button
+            class="theme-toggle"
+            id="themeToggle"
+            aria-label="Changer de th&egrave;me"
+          >
+            <svg
+              class="icon-sun"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <circle cx="12" cy="12" r="5" />
+              <line x1="12" y1="1" x2="12" y2="3" />
+              <line x1="12" y1="21" x2="12" y2="23" />
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+              <line x1="1" y1="12" x2="3" y2="12" />
+              <line x1="21" y1="12" x2="23" y2="12" />
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+            </svg>
+            <svg
+              class="icon-moon"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" />
+            </svg>
+          </button>
+          <a href="#contact" class="nav-cta">Me contacter</a>
+        </div>
+        <button class="nav-toggle" id="navToggle" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section id="accueil" class="hero">
+      <div class="hero-bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+      </div>
+      <div class="hero-grid container">
+        <div class="hero-content reveal-left">
+          <div class="hero-badge">
+            <span class="badge-dot"></span>
+            Disponible pour de nouvelles opportunit&eacute;s
+          </div>
+          <h1 class="hero-title">
+            Bonjour, je suis<br />
+            <span class="gradient-text">Souleymane Sebgo</span>
+          </h1>
+          <p class="hero-subtitle">
+            <span class="typewriter" id="typewriter"></span
+            ><span class="typewriter-cursor">|</span>
+          </p>
+          <p class="hero-description">
+            Ing&eacute;nieur informatique sp&eacute;cialis&eacute; en
+            d&eacute;veloppement Full-Stack et applications mobiles. Je
+            con&ccedil;ois des solutions web et mobile robustes, et
+            j&rsquo;accompagne les professionnels dans
+            l&rsquo;int&eacute;gration de l&rsquo;IA g&eacute;n&eacute;rative
+            dans leurs workflows quotidiens.
+          </p>
+          <div class="hero-actions">
+            <a href="#projets" class="btn btn-primary">
+              <span>Voir mes projets</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path
+                  d="M3 8h10M9 4l4 4-4 4"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
+            <a
+              href="https://github.com/Wayenia"
+              target="_blank"
+              rel="noopener"
+              class="btn btn-outline"
+            >
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+              >
+                <path
+                  d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"
+                />
+              </svg>
+              <span>GitHub</span>
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <span class="stat-number" data-target="10">0</span
+              ><span class="stat-plus">+</span>
+              <span class="stat-label">Projets r&eacute;alis&eacute;s</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+              <span class="stat-number" data-target="15">0</span
+              ><span class="stat-plus">+</span>
+              <span class="stat-label">Certifications</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+              <span class="stat-number" data-target="5">0</span
+              ><span class="stat-plus">+</span>
+              <span class="stat-label"
+                >Ann&eacute;es d&rsquo;exp&eacute;rience</span
+              >
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual reveal-right">
+          <div class="hero-code-block">
+            <div class="code-header">
+              <div class="code-dots">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <span class="code-title">profile.py</span>
+            </div>
+            <pre
+              class="code-body"
+            ><code><span class="kw">class</span> <span class="cls">Developpeur</span>:
+    <span class="kw">def</span> <span class="fn">__init__</span>(<span class="self">self</span>):
+        <span class="self">self</span>.nom = <span class="str">"Souleymane Sebgo"</span>
+        <span class="self">self</span>.role = <span class="str">"Full-Stack Dev"</span>
+        <span class="self">self</span>.stack = [
+            <span class="str">"Django"</span>, <span class="str">"Flutter"</span>,
+            <span class="str">"Dart"</span>, <span class="str">"TailwindCSS"</span>,
+            <span class="str">"Docker"</span>, <span class="str">"PostgreSQL"</span>
+        ]
+        <span class="self">self</span>.passion = <span class="str">"IA G&eacute;n&eacute;rative"</span>
+        <span class="self">self</span>.disponible = <span class="bool">True</span></code></pre>
+          </div>
+        </div>
+      </div>
+      <a
+        href="#apropos"
+        class="scroll-indicator"
+        aria-label="D&eacute;filer vers le bas"
+      >
+        <div class="mouse">
+          <div class="mouse-wheel"></div>
+        </div>
+      </a>
+    </section>
+
+    <!-- ===== A PROPOS ===== -->
+    <section id="apropos" class="section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">&Agrave; propos</span>
+          <h2 class="section-title">
+            Qui suis-je<span class="accent-dot">.</span>
+          </h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text reveal-left">
+            <p class="about-intro">
+              Ing&eacute;nieur informatique dipl&ocirc;m&eacute;, je suis
+              sp&eacute;cialis&eacute; en
+              <strong>d&eacute;veloppement logiciel Full-Stack</strong>, en
+              int&eacute;gration d&rsquo;API s&eacute;curis&eacute;es et en
+              informatique d&eacute;cisionnelle. Ma mission&nbsp;: concevoir des
+              applications web et mobile performantes tout en accompagnant les
+              professionnels dans l&rsquo;adoption de l&rsquo;<strong
+                >IA g&eacute;n&eacute;rative</strong
+              >
+              au quotidien.
+            </p>
+            <p>
+              Fort d&rsquo;une exp&eacute;rience significative &agrave; la
+              <strong
+                >Direction G&eacute;n&eacute;rale des Imp&ocirc;ts (DGI)</strong
+              >
+              de Ouagadougou sur des missions de data visualisation,
+              d&eacute;tection de fraudes et monitoring des grandes entreprises,
+              je combine comp&eacute;tences techniques et vision m&eacute;tier
+              pour livrer des solutions impactantes. Actuellement
+              Consultant Independant chez
+              <strong>GUESS-SOLOMONDE Sarl</strong>, je cr&eacute;e des
+              applications web sous
+              <strong>REACT Js, Django/TailwindCSS</strong>, des applications
+              mobiles avec <strong>Flutter/Dart</strong> et les integrations
+              d'APIs securisees avec
+              <strong>DANGO REST FRAMEWORK (DRF)</strong>.
+            </p>
+            <p>
+              Passionn&eacute; par les technologies &eacute;mergentes, je suis
+              certifi&eacute; en
+              <strong
+                >GenAI pour le d&eacute;veloppement Front-End et
+                Back-End</strong
+              >, et je milite pour une int&eacute;gration intelligente de
+              l&rsquo;IA dans les workflows de d&eacute;veloppement. Mon
+              objectif&nbsp;: rejoindre une &eacute;quipe innovante o&ugrave; je
+              pourrai contribuer &agrave; des projets ambitieux tout en
+              continuant &agrave; apprendre et partager.
+            </p>
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <div class="highlight-icon">
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                    <path d="M2 17l10 5 10-5" />
+                    <path d="M2 12l10 5 10-5" />
+                  </svg>
+                </div>
+                <div>
+                  <strong>Architecture Logicielle</strong>
+                  <span>Conception d&rsquo;applications scalables</span>
+                </div>
+              </div>
+              <div class="highlight-item">
+                <div class="highlight-icon">
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <rect x="2" y="3" width="20" height="14" rx="2" />
+                    <line x1="8" y1="21" x2="16" y2="21" />
+                    <line x1="12" y1="17" x2="12" y2="21" />
+                  </svg>
+                </div>
+                <div>
+                  <strong>IA G&eacute;n&eacute;rative</strong>
+                  <span>Coaching &amp; int&eacute;gration professionnelle</span>
+                </div>
+              </div>
+              <div class="highlight-item">
+                <div class="highlight-icon">
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  </svg>
+                </div>
+                <div>
+                  <strong>S&eacute;curit&eacute; &amp; Performance</strong>
+                  <span>APIs REST s&eacute;curis&eacute;es, Docker</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="about-visual reveal-right">
+            <div class="about-card">
+              <div class="card-pattern"></div>
+              <div class="card-content">
+                <div class="card-avatar">
+                  <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
+                    <circle
+                      cx="40"
+                      cy="40"
+                      r="38"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-dasharray="4 4"
+                    />
+                    <circle
+                      cx="40"
+                      cy="32"
+                      r="12"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    />
+                    <path
+                      d="M18 68c0-12.15 9.85-22 22-22s22 9.85 22 22"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    />
+                  </svg>
+                </div>
+                <h3>Souleymane SEBGO</h3>
+                <p class="card-role">
+                  D&eacute;veloppeur Full-Stack &amp; Coach IA
+                </p>
+                <div class="card-location">
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                  Ouagadougou, Zone 1 &ndash; Burkina Faso
+                </div>
+                <div class="card-tags">
+                  <span class="tag">Full-Stack</span>
+                  <span class="tag">Flutter</span>
+                  <span class="tag">Django</span>
+                  <span class="tag">IA</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EXPERIENCE ===== -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">Parcours</span>
+          <h2 class="section-title">
+            Exp&eacute;rience professionnelle<span class="accent-dot">.</span>
+          </h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item reveal-up">
+            <div class="timeline-marker">
+              <div class="marker-dot"></div>
+              <div class="marker-line"></div>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div>
+                  <h3>D&eacute;veloppeur Full-Stack</h3>
+                  <p class="timeline-company">GUESS-SOLOMONDE Sarl</p>
+                </div>
+                <span class="timeline-date"
+                  >Mars 2025 &ndash; Pr&eacute;sent</span
+                >
+              </div>
+              <ul>
+                <li>
+                  D&eacute;veloppement d&rsquo;applications web sous
+                  <strong>Django / TailwindCSS</strong> avec une architecture
+                  propre et maintenable
+                </li>
+                <li>
+                  Cr&eacute;ation d&rsquo;APIs REST s&eacute;curis&eacute;es via
+                  <strong>Django REST Framework</strong> : authentification,
+                  contr&ocirc;le d&rsquo;acc&egrave;s, validation des
+                  entr&eacute;es
+                </li>
+                <li>
+                  D&eacute;veloppement d&rsquo;applications mobiles
+                  cross-platform avec <strong>Flutter / Dart</strong>
+                </li>
+                <li>
+                  Int&eacute;gration de l&rsquo;IA g&eacute;n&eacute;rative dans
+                  les processus de d&eacute;veloppement pour
+                  acc&eacute;l&eacute;rer la productivit&eacute;
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="timeline-item reveal-up">
+            <div class="timeline-marker">
+              <div class="marker-dot"></div>
+              <div class="marker-line"></div>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div>
+                  <h3>Stagiaire en Informatique D&eacute;cisionnelle</h3>
+                  <p class="timeline-company">
+                    Direction G&eacute;n&eacute;rale des Imp&ocirc;ts (DGI)
+                    &ndash; Ouagadougou
+                  </p>
+                </div>
+                <span class="timeline-date"
+                  >F&eacute;v. 2024 &ndash; Sept. 2024</span
+                >
+              </div>
+              <ul>
+                <li>
+                  Conception de
+                  <strong>tableaux de bord d&eacute;cisionnels</strong> sous
+                  Power BI et Qlik Sense pour le suivi des grandes entreprises
+                </li>
+                <li>
+                  Mod&eacute;lisation et interpr&eacute;tation de
+                  <strong>graphes de fraudes</strong> avec Neo4j (analyse de
+                  liens, d&eacute;tection d&rsquo;anomalies)
+                </li>
+                <li>
+                  Monitoring des indicateurs de performance (KPI)
+                  destin&eacute;s &agrave; l&rsquo;encadrement sup&eacute;rieur
+                </li>
+                <li>
+                  Collaboration avec les &eacute;quipes m&eacute;tier pour la
+                  fiabilisation des donn&eacute;es fiscales
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="timeline-item reveal-up">
+            <div class="timeline-marker">
+              <div class="marker-dot"></div>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div>
+                  <h3>Stagiaire en D&eacute;veloppement Informatique</h3>
+                  <p class="timeline-company">
+                    Commission &Eacute;lectorale Nationale Ind&eacute;pendante
+                    (CENI)
+                  </p>
+                </div>
+                <span class="timeline-date"
+                  >Oct. 2024 &ndash; D&eacute;c. 2024</span
+                >
+              </div>
+              <ul>
+                <li>
+                  D&eacute;veloppement d&rsquo;une application web avec
+                  <strong>AngularJS et Flask</strong>
+                </li>
+                <li>
+                  Contribution &agrave; l&rsquo;ergonomie de l&rsquo;interface
+                  utilisateur (d&eacute;veloppement front-end)
+                </li>
+                <li>
+                  Int&eacute;gration de composants r&eacute;utilisables et
+                  optimisation de l&rsquo;exp&eacute;rience utilisateur
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== COMPETENCES ===== -->
+    <section id="competences" class="section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">Expertise</span>
+          <h2 class="section-title">
+            Comp&eacute;tences techniques<span class="accent-dot">.</span>
+          </h2>
+          <p class="section-desc">
+            Un &eacute;cosyst&egrave;me technologique complet pour cr&eacute;er
+            des solutions web et mobiles performantes, de la conception au
+            d&eacute;ploiement.
+          </p>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card reveal-up" data-delay="0">
+            <div class="skill-icon frontend">
+              <svg
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <rect x="2" y="3" width="20" height="14" rx="2" />
+                <line x1="8" y1="21" x2="16" y2="21" />
+                <line x1="12" y1="17" x2="12" y2="21" />
+              </svg>
+            </div>
+            <h3>Front-End</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">HTML5</span>
+              <span class="skill-tag">CSS3</span>
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">TailwindCSS</span>
+              <span class="skill-tag">Bootstrap</span>
+              <span class="skill-tag">AngularJS</span>
+            </div>
+            <div class="skill-bar-group">
+              <div class="skill-bar-item">
+                <span>HTML / CSS</span>
+                <div class="skill-bar">
+                  <div class="skill-fill" data-width="95"></div>
+                </div>
+              </div>
+              <div class="skill-bar-item">
+                <span>JavaScript</span>
+                <div class="skill-bar">
+                  <div class="skill-fill" data-width="80"></div>
+                </div>
+              </div>
+              <div class="skill-bar-item">
+                <span>TailwindCSS</span>
+                <div class="skill-bar">
+                  <div class="skill-fill" data-width="85"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="skill-card reveal-up" data-delay="100">
+            <div class="skill-icon backend">
+              <svg
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <rect x="2" y="2" width="20" height="8" rx="2" />
+                <rect x="2" y="14" width="20" height="8" rx="2" />
+                <circle cx="6" cy="6" r="1" />
+                <circle cx="6" cy="18" r="1" />
+              </svg>
+            </div>
+            <h3>Back-End</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">Django</span>
+              <span class="skill-tag">DRF</span>
+              <span class="skill-tag">Flask</span>
+              <span class="skill-tag">SQL</span>
+              <span class="skill-tag">REST API</span>
+            </div>
+            <div class="skill-bar-group">
+              <div class="skill-bar-item">
+                <span>Python / Django</span>
+                <div class="skill-bar">
+                  <div class="skill-fill" data-width="90"></div>
+                </div>
+              </div>
+              <div class="skill-bar-item">
+                <span>Django REST</span>
+                <div class="skill-bar">
+                  <div class="skill-fill" data-width="88"></div>
+                </div>
+              </div>
+              <div class="skill-bar-item">
+                <span>SQL</span>
+                <div class="skill-bar">
+                  <div class="skill-fill" data-width="85"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="skill-card reveal-up" data-delay="200">
+            <div class="skill-icon mobile">
+              <svg
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <rect x="5" y="2" width="14" height="20" rx="2" />
+                <line x1="12" y1="18" x2="12.01" y2="18" />
+              </svg>
+            </div>
+            <h3>Mobile</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">Flutter</span>
+              <span class="skill-tag">Dart</span>
+              <span class="skill-tag">iOS</span>
+              <span class="skill-tag">Android</span>
+            </div>
+            <div class="skill-bar-group">
+              <div class="skill-bar-item">
+                <span>Flutter / Dart</span>
+                <div class="skill-bar">
+                  <div class="skill-fill" data-width="88"></div>
+                </div>
+              </div>
+              <div class="skill-bar-item">
+                <span>Gestion d&rsquo;&eacute;tat</span>
+                <div class="skill-bar">
+                  <div class="skill-fill" data-width="80"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="skill-card reveal-up" data-delay="300">
+            <div class="skill-icon devops">
+              <svg
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                <path d="M2 17l10 5 10-5" />
+                <path d="M2 12l10 5 10-5" />
+              </svg>
+            </div>
+            <h3>DevOps &amp; Outils</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">Docker</span>
+              <span class="skill-tag">Git / GitHub</span>
+              <span class="skill-tag">Linux</span>
+              <span class="skill-tag">Power BI</span>
+              <span class="skill-tag">Neo4j</span>
+              <span class="skill-tag">Qlik Sense</span>
+            </div>
+            <div class="skill-bar-group">
+              <div class="skill-bar-item">
+                <span>Docker</span>
+                <div class="skill-bar">
+                  <div class="skill-fill" data-width="75"></div>
+                </div>
+              </div>
+              <div class="skill-bar-item">
+                <span>Git / GitHub</span>
+                <div class="skill-bar">
+                  <div class="skill-fill" data-width="90"></div>
+                </div>
+              </div>
+              <div class="skill-bar-item">
+                <span>Power BI</span>
+                <div class="skill-bar">
+                  <div class="skill-fill" data-width="78"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section IA -->
+        <div class="ai-section reveal-up">
+          <div class="ai-glow"></div>
+          <div class="ai-content">
+            <div class="ai-badge">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M12 2a4 4 0 014 4v2a4 4 0 01-8 0V6a4 4 0 014-4z" />
+                <path d="M16 14H8a6 6 0 000 12h8a6 6 0 000-12z" />
+                <circle cx="9" cy="20" r="1" />
+                <circle cx="15" cy="20" r="1" />
+              </svg>
+              IA G&eacute;n&eacute;rative
+            </div>
+            <h3>Coach en IA pour les d&eacute;veloppeurs</h3>
+            <p>
+              Certifi&eacute; en
+              <strong
+                >GenAI pour le d&eacute;veloppement Front-End et
+                Back-End</strong
+              >
+              par Coursera, j&rsquo;accompagne les &eacute;quipes et les
+              d&eacute;veloppeurs dans l&rsquo;int&eacute;gration optimale des
+              outils d&rsquo;IA g&eacute;n&eacute;rative (ChatGPT, Claude,
+              Copilot, etc.) dans leurs flux de travail quotidiens. De la
+              g&eacute;n&eacute;ration de code &agrave; la documentation
+              automatique, en passant par le d&eacute;bogage assist&eacute; et
+              la conception d&rsquo;architecture, je montre comment transformer
+              l&rsquo;IA en un v&eacute;ritable acc&eacute;l&eacute;rateur de
+              carri&egrave;re.
+            </p>
+            <div class="ai-capabilities">
+              <div class="ai-cap">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <polyline points="16 18 22 12 16 6" />
+                  <polyline points="8 6 2 12 8 18" />
+                </svg>
+                <span>G&eacute;n&eacute;ration de code assist&eacute;e</span>
+              </div>
+              <div class="ai-cap">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"
+                  />
+                  <polyline points="14 2 14 8 20 8" />
+                  <line x1="16" y1="13" x2="8" y2="13" />
+                  <line x1="16" y1="17" x2="8" y2="17" />
+                </svg>
+                <span>Documentation automatique</span>
+              </div>
+              <div class="ai-cap">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <circle cx="11" cy="11" r="8" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                </svg>
+                <span>D&eacute;bogage intelligent</span>
+              </div>
+              <div class="ai-cap">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z" />
+                  <path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z" />
+                </svg>
+                <span>Formation &amp; coaching</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJETS ===== -->
+    <section id="projets" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">R&eacute;alisations</span>
+          <h2 class="section-title">
+            Projets phares<span class="accent-dot">.</span>
+          </h2>
+          <p class="section-desc">
+            D&eacute;couvrez une s&eacute;lection de projets qui illustrent ma
+            ma&icirc;trise des technologies Full-Stack et mobile.
+          </p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card reveal-up" data-delay="0">
+            <div class="project-header">
+              <div class="project-icon">
+                <svg
+                  width="28"
+                  height="28"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M23 21v-2a4 4 0 00-3-3.87" />
+                  <path d="M16 3.13a4 4 0 010 7.75" />
+                </svg>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://github.com/Wayenia/student-management-app-flutter"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="GitHub"
+                >
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                  >
+                    <path
+                      d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"
+                    />
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <h3>Student Management App</h3>
+            <p class="project-desc">
+              Application mobile Flutter de gestion compl&egrave;te des
+              &eacute;tudiants avec authentification, CRUD, recherche et suivi
+              acad&eacute;mique. Architecture propre avec gestion
+              d&rsquo;&eacute;tat.
+            </p>
+            <div class="project-tech">
+              <span>Flutter</span><span>Dart</span><span>Django REST</span>
+            </div>
+          </article>
+          <article class="project-card reveal-up" data-delay="100">
+            <div class="project-header">
+              <div class="project-icon">
+                <svg
+                  width="28"
+                  height="28"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <circle cx="12" cy="12" r="10" />
+                  <polyline points="12 6 12 12 16 14" />
+                </svg>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://github.com/Wayenia/time-tracking-app-flutter"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="GitHub"
+                >
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                  >
+                    <path
+                      d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"
+                    />
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <h3>Time Tracking App</h3>
+            <p class="project-desc">
+              Application mobile de suivi du temps de travail avec
+              chronom&egrave;tre, rapports hebdomadaires, cat&eacute;gories de
+              t&acirc;ches et tableau de bord analytique.
+            </p>
+            <div class="project-tech">
+              <span>Flutter</span><span>Dart</span><span>SQLite</span>
+            </div>
+          </article>
+          <article class="project-card reveal-up" data-delay="200">
+            <div class="project-header">
+              <div class="project-icon">
+                <svg
+                  width="28"
+                  height="28"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <line x1="12" y1="1" x2="12" y2="23" />
+                  <path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6" />
+                </svg>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://github.com/Wayenia/expense-manager-flutter"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="GitHub"
+                >
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                  >
+                    <path
+                      d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"
+                    />
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <h3>Expense Manager</h3>
+            <p class="project-desc">
+              Application de gestion des d&eacute;penses avec
+              cat&eacute;gorisation automatique, graphiques de d&eacute;penses,
+              budget mensuel et export de donn&eacute;es.
+            </p>
+            <div class="project-tech">
+              <span>Flutter</span><span>Dart</span><span>Graphiques</span>
+            </div>
+          </article>
+          <article class="project-card reveal-up" data-delay="300">
+            <div class="project-header">
+              <div class="project-icon">
+                <svg
+                  width="28"
+                  height="28"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z" />
+                  <path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z" />
+                </svg>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://github.com/Wayenia/practice-project-for-app-developers"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="GitHub"
+                >
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                  >
+                    <path
+                      d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"
+                    />
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <h3>Practice Projects</h3>
+            <p class="project-desc">
+              Collection de projets pratiques en Python pour le
+              d&eacute;veloppement d&rsquo;applications. Scripts utilitaires,
+              automatisation et algorithmes fondamentaux.
+            </p>
+            <div class="project-tech">
+              <span>Python</span><span>Algorithmique</span><span>API</span>
+            </div>
+          </article>
+          <article class="project-card reveal-up" data-delay="400">
+            <div class="project-header">
+              <div class="project-icon">
+                <svg
+                  width="28"
+                  height="28"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"
+                  />
+                  <polyline points="14 2 14 8 20 8" />
+                  <line x1="16" y1="13" x2="8" y2="13" />
+                  <line x1="16" y1="17" x2="8" y2="17" />
+                </svg>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://github.com/Wayenia/online-resume-html-css"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="GitHub"
+                >
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                  >
+                    <path
+                      d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"
+                    />
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <h3>Online Resume</h3>
+            <p class="project-desc">
+              CV en ligne responsive d&eacute;velopp&eacute; en HTML/CSS pur.
+              Mise en page professionnelle, optimis&eacute;e pour le
+              r&eacute;f&eacute;rencement et accessible sur tous les
+              &eacute;crans.
+            </p>
+            <div class="project-tech">
+              <span>HTML5</span><span>CSS3</span><span>Responsive</span>
+            </div>
+          </article>
+          <article class="project-card reveal-up" data-delay="500">
+            <div class="project-header">
+              <div class="project-icon">
+                <svg
+                  width="28"
+                  height="28"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <polygon
+                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+                  />
+                </svg>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://github.com/Wayenia/ai-training-html-css"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="GitHub"
+                >
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                  >
+                    <path
+                      d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"
+                    />
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <h3>AI Training HTML/CSS</h3>
+            <p class="project-desc">
+              Projet de formation HTML/CSS avec int&eacute;gration
+              d&rsquo;outils IA pour l&rsquo;apprentissage
+              acc&eacute;l&eacute;r&eacute; du d&eacute;veloppement front-end.
+            </p>
+            <div class="project-tech">
+              <span>HTML5</span><span>CSS3</span><span>Outils IA</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CERTIFICATIONS ===== -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">Formation</span>
+          <h2 class="section-title">
+            Quelques certifications<span class="accent-dot">.</span>
+          </h2>
+        </div>
+        <div class="certs-grid">
+          <div class="cert-card reveal-up">
+            <div class="cert-icon ibm">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+              >
+                <path
+                  d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"
+                />
+              </svg>
+            </div>
+            <div class="cert-info">
+              <h4>
+                Flutter and Dart : D&eacute;veloppement iOS, Android et
+                applications mobiles
+              </h4>
+              <p>IBM &bull; Coursera &bull; Mars 2026</p>
+            </div>
+            <div class="cert-badge">IBM</div>
+          </div>
+          <div class="cert-card reveal-up">
+            <div class="cert-icon genai">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M12 2a4 4 0 014 4v2a4 4 0 01-8 0V6a4 4 0 014-4z" />
+                <path d="M16 14H8a6 6 0 000 12h8a6 6 0 000-12z" />
+              </svg>
+            </div>
+            <div class="cert-info">
+              <h4>GenAI pour le d&eacute;veloppement Back-End Web</h4>
+              <p>Coursera &bull; Starweaver &bull; D&eacute;c. 2025</p>
+            </div>
+            <div class="cert-badge">GenAI</div>
+          </div>
+          <div class="cert-card reveal-up">
+            <div class="cert-icon genai">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M12 2a4 4 0 014 4v2a4 4 0 01-8 0V6a4 4 0 014-4z" />
+                <path d="M16 14H8a6 6 0 000 12h8a6 6 0 000-12z" />
+              </svg>
+            </div>
+            <div class="cert-info">
+              <h4>GenAI pour le d&eacute;veloppement Front-End</h4>
+              <p>Coursera &bull; Starweaver &bull; D&eacute;c. 2025</p>
+            </div>
+            <div class="cert-badge">GenAI</div>
+          </div>
+          <div class="cert-card reveal-up">
+            <div class="cert-icon linux">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <rect x="2" y="2" width="20" height="8" rx="2" />
+                <rect x="2" y="14" width="20" height="8" rx="2" />
+              </svg>
+            </div>
+            <div class="cert-info">
+              <h4>
+                Linux : Redirection d&rsquo;entr&eacute;es/sorties pour DevOps
+              </h4>
+              <p>Coursera &bull; D&eacute;c. 2025</p>
+            </div>
+            <div class="cert-badge">DevOps</div>
+          </div>
+          <div class="cert-card reveal-up">
+            <div class="cert-icon sql">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <ellipse cx="12" cy="5" rx="9" ry="3" />
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+              </svg>
+            </div>
+            <div class="cert-info">
+              <h4>
+                SQL en action : Requ&ecirc;tes, agr&eacute;gations et jointures
+                de donn&eacute;es
+              </h4>
+              <p>Coursera &bull; D&eacute;c. 2025</p>
+            </div>
+            <div class="cert-badge">SQL</div>
+          </div>
+          <div class="cert-card reveal-up">
+            <div class="cert-icon excel">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path
+                  d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"
+                />
+                <polyline points="14 2 14 8 20 8" />
+                <line x1="8" y1="13" x2="16" y2="13" />
+                <line x1="8" y1="17" x2="16" y2="17" />
+              </svg>
+            </div>
+            <div class="cert-info">
+              <h4>
+                Cr&eacute;er un suivi de gestion de projet avec Microsoft Excel
+              </h4>
+              <p>Coursera &bull; D&eacute;c. 2025</p>
+            </div>
+            <div class="cert-badge">Excel</div>
+          </div>
+          <div class="cert-card reveal-up">
+            <div class="cert-icon data">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+              </svg>
+            </div>
+            <div class="cert-info">
+              <h4>Data Science et Programmation R</h4>
+              <p>Udemy &bull; Mai 2022</p>
+            </div>
+            <div class="cert-badge">Data</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT (STATIQUE) ===== -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">Contact</span>
+          <h2 class="section-title">
+            Mes coordonn&eacute;es<span class="accent-dot">.</span>
+          </h2>
+        </div>
+        <div class="contact-static reveal-up">
+          <div class="contact-card">
+            <div class="contact-card-icon">
+              <svg
+                width="28"
+                height="28"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path
+                  d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+            </div>
+            <div class="contact-card-info">
+              <h4>Adresse e-mail</h4>
+              <a href="mailto:souleysebgo7226@gmail.com"
+                >souleysebgo7226@gmail.com</a
+              >
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-icon whatsapp">
+              <svg
+                width="28"
+                height="28"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+              >
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+                />
+              </svg>
+            </div>
+            <div class="contact-card-info">
+              <h4>WhatsApp</h4>
+              <a href="https://wa.me/22672262412" target="_blank" rel="noopener"
+                >+226 72 26 24 12</a
+              >
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-icon location">
+              <svg
+                width="28"
+                height="28"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </div>
+            <div class="contact-card-info">
+              <h4>Localisation</h4>
+              <span>Ouagadougou, Zone 1 &ndash; Burkina Faso</span>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-icon github">
+              <svg
+                width="28"
+                height="28"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+              >
+                <path
+                  d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"
+                />
+              </svg>
+            </div>
+            <div class="contact-card-info">
+              <h4>GitHub</h4>
+              <a
+                href="https://github.com/Wayenia"
+                target="_blank"
+                rel="noopener"
+                >github.com/Wayenia</a
+              >
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-icon linkedin">
+              <svg
+                width="28"
+                height="28"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+              >
+                <path
+                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                />
+              </svg>
+            </div>
+            <div class="contact-card-info">
+              <h4>LinkedIn</h4>
+              <a
+                href="https://linkedin.com/in/souleymane-sebgo-055906244/"
+                target="_blank"
+                rel="noopener"
+                >linkedin.com/in/souleymane-sebgo</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <!-- Bouton Telecharger CV -->
+        <div class="cv-download-section reveal-up">
+          <a
+            href="assets/cv-souleymane-sebgo.pdf"
+            download
+            class="btn-cv"
+            id="cvBtn"
+          >
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+            <span>T&eacute;l&eacute;charger mon CV</span>
+          </a>
+          <p class="cv-note">
+            Format PDF &bull; Pr&ecirc;t &agrave; imprimer ou &agrave; partager
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <a href="#accueil" class="logo"
+              ><span class="logo-bracket">&lt;</span>SS<span
+                class="logo-bracket"
+                >/&gt;</span
+              ></a
+            >
+            <p>
+              D&eacute;veloppeur Full-Stack &amp; Coach IA
+              G&eacute;n&eacute;rative
+            </p>
+          </div>
+          <div class="footer-copy">
+            <p>&copy; 2026 Souleymane Sebgo.</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
